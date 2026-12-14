@@ -1,0 +1,13 @@
+bin/
+obj/
+.vs/
+*.user
+
+# Playwright artifacts and reports
+/test-results/
+/allure-results/
+/allure-report/
+results.xml
+
+# Secrets
+.env
